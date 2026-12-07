@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Elf", "Elf.csproj", "{3B4C07FA-A22B-4C1D-B628-C34A2E57D879}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Elf.Tests", "..\Elf.Tests\Elf.Tests.csproj", "{7D25BB3B-32B5-4F38-B8F6-880EE4AEC566}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3B4C07FA-A22B-4C1D-B628-C34A2E57D879}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B4C07FA-A22B-4C1D-B628-C34A2E57D879}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B4C07FA-A22B-4C1D-B628-C34A2E57D879}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B4C07FA-A22B-4C1D-B628-C34A2E57D879}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D25BB3B-32B5-4F38-B8F6-880EE4AEC566}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D25BB3B-32B5-4F38-B8F6-880EE4AEC566}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D25BB3B-32B5-4F38-B8F6-880EE4AEC566}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D25BB3B-32B5-4F38-B8F6-880EE4AEC566}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F5682E1D-FD05-40B9-9643-C0DA3289C169}
+	EndGlobalSection
+EndGlobal
